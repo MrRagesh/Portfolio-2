@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragesh - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Ragesh</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="floating-particles"></div>
+        <div class="container">
+            <div class="home-content">
+                <div class="profile-section">
+                    <div class="profile-image-container">
+                        <div class="profile-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Ragesh Profile" id="profile-img">
+                            <div class="profile-ring"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-section">
+                    <h1 class="name-title">Hi, I'm <span class="highlight">Ragesh</span></h1>
+                    <div class="typing-container">
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="description">Passionate Full Stack Developer with expertise in modern web technologies, creating stunning user experiences and robust backend solutions.</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" id="download-cv">
+                            <i class="fas fa-download"></i> Download CV
+                        </button>
+                        <button class="btn btn-secondary" id="download-resume">
+                            <i class="fas fa-file-alt"></i> Download Resume
+                        </button>
+                        <button class="btn btn-outline" onclick="scrollToSection('contact')">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text slide-in-left">
+                    <p class="about-description">I'm a passionate Full Stack Developer with a keen eye for design and a love for creating exceptional digital experiences. With expertise spanning from frontend technologies to backend development, I bring ideas to life through clean, efficient code and stunning visual design.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>30+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images slide-in-right">
+                    <div class="image-grid">
+                        <div class="image-item">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&h=200&fit=crop" alt="Coding">
+                        </div>
+                        <div class="image-item">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" alt="Design">
+                        </div>
+                        <div class="image-item">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=200&fit=crop" alt="Analytics">
+                        </div>
+                        <div class="image-item">
+                            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=300&h=200&fit=crop" alt="Meeting">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container fade-in">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category slide-in-left">
+                    <h3><i class="fas fa-code"></i> Full Stack Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>React.js</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MongoDB</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3><i class="fas fa-paint-brush"></i> Design & Graphics</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Adobe Photoshop</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Figma</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Adobe Illustrator</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>UI/UX Design</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category slide-in-right">
+                    <h3><i class="fas fa-video"></i> Video & Media</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>Adobe Premiere Pro</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>After Effects</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>DaVinci Resolve</span>
+                            <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tools-section fade-in">
+                <h3>Tools & Technologies</h3>
+                <div class="tools-grid">
+                    <div class="tool-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                    <div class="tool-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                    <div class="tool-item"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+                    <div class="tool-item"><i class="fab fa-react"></i><span>React</span></div>
+                    <div class="tool-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                    <div class="tool-item"><i class="fab fa-python"></i><span>Python</span></div>
+                    <div class="tool-item"><i class="fas fa-database"></i><span>MongoDB</span></div>
+                    <div class="tool-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                    <div class="tool-item"><i class="fab fa-docker"></i><span>Docker</span></div>
+                    <div class="tool-item"><i class="fab fa-aws"></i><span>AWS</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container fade-in">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=600&h=400&fit=crop" alt="E-commerce Platform">
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Nexus E-Commerce</h3>
+                        <p>A full-featured e-commerce platform with real-time inventory management, secure payments, and a modern dashboard.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="AI Dashboard">
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">TensorFlow</span>
+                                <span class="tag">D3.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Insight Analytics</h3>
+                        <p>AI-powered analytics dashboard that visualizes complex datasets with interactive charts and predictive modeling.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=600&h=400&fit=crop" alt="Social Media App">
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ConnectHub</h3>
+                        <p>A high-performance social media application featuring real-time chat, media sharing, and community groups.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container fade-in">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item slide-in-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Computer Science</h3>
+                        <span class="timeline-date">2020 - 2024</span>
+                        <p>University of Technology</p>
+                        <p>Specialized in Software Engineering and Web Development. Graduated with First Class Honors.</p>
+                    </div>
+                </div>
+                <div class="timeline-item slide-in-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Web Development Certification</h3>
+                        <span class="timeline-date">2023</span>
+                        <p>FreeCodeCamp</p>
+                        <p>Comprehensive certification covering HTML, CSS, JavaScript, React, Node.js, and databases.</p>
+                    </div>
+                </div>
+                <div class="timeline-item slide-in-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>UI/UX Design Specialization</h3>
+                        <span class="timeline-date">2022</span>
+                        <p>Google UX Design Certificate</p>
+                        <p>Advanced training in user experience design, prototyping, and design thinking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container fade-in">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Best Developer Award</h3>
+                    <p>Tech Innovation Summit 2024</p>
+                    <span class="achievement-year">2024</span>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>React Developer Certification</h3>
+                    <p>Meta (Facebook) Certified</p>
+                    <span class="achievement-year">2023</span>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>AWS Solutions Architect</h3>
+                    <p>Amazon Web Services</p>
+                    <span class="achievement-year">2023</span>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Top Freelancer</h3>
+                    <p>Upwork Rising Talent</p>
+                    <span class="achievement-year">2022</span>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Adobe Certified Expert</h3>
+                    <p>Photoshop & Illustrator</p>
+                    <span class="achievement-year">2022</span>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>GitHub Arctic Code Vault</h3>
+                    <p>Contributor Badge</p>
+                    <span class="achievement-year">2021</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container fade-in">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info slide-in-left">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new opportunities and exciting projects. Whether you need a full-stack developer, UI/UX designer, or a creative freelancer, I'm here to help bring your ideas to life.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ragesh.developer@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tiruchirappalli, Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form slide-in-right" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Ragesh. All rights reserved. Built with passion and code.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Background Effects -->
+    <div class="background-effects">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
